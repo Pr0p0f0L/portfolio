@@ -18,8 +18,6 @@ export const summary =
   "CSE graduate ranked 3rd of 128 at AUST (CGPA 3.859, Dean's List) with strong foundations in SQL, relational databases, Python and data structures. I have taught DBMS, Data Analytics and Data Mining at university level and conduct applied computer vision research with YOLO. I'm eager to apply data, database and AI skills to real business operations, and I'm quick to pick up new tools and workflows.";
 
 export const highlights = [
-  { value: "3rd / 128", label: "Class rank, BSc CSE" },
-  { value: "3.859", label: "CGPA out of 4.00" },
   { value: "Dean's List", label: "of Honor, AUST" },
 ];
 

@@ -143,7 +143,7 @@ export default function Home() {
           <p className="max-w-3xl text-lg leading-relaxed text-slate-300">
             {summary}
           </p>
-          <div className="mt-10 grid gap-4 sm:grid-cols-3">
+          <div className="mt-10 grid max-w-xs gap-4">
             {highlights.map((h) => (
               <div
                 key={h.label}
