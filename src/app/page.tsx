@@ -52,6 +52,7 @@ function Tag({ children }: { children: ReactNode }) {
 export default function Home() {
   const links = [
     { label: "Email", href: `mailto:${profile.email}` },
+    { label: "Call", href: `tel:${profile.phone}` },
     { label: "LinkedIn", href: profile.linkedin },
     ...(profile.github ? [{ label: "GitHub", href: profile.github }] : []),
   ];
@@ -253,15 +254,23 @@ export default function Home() {
               Let&apos;s work together
             </h3>
             <p className="mt-2 max-w-xl text-slate-300">
-              I&apos;m open to roles in data, databases and applied AI. The
-              quickest way to reach me is by email.
+              I&apos;m open to roles in data, databases and applied AI. Reach me
+              by email or phone.
             </p>
-            <a
-              href={`mailto:${profile.email}`}
-              className="mt-6 inline-block break-all text-lg font-medium text-sky-300 hover:text-sky-200"
-            >
-              {profile.email}
-            </a>
+            <div className="mt-6 flex flex-col gap-2">
+              <a
+                href={`mailto:${profile.email}`}
+                className="break-all text-lg font-medium text-sky-300 hover:text-sky-200"
+              >
+                {profile.email}
+              </a>
+              <a
+                href={`tel:${profile.phone}`}
+                className="text-lg font-medium text-sky-300 hover:text-sky-200"
+              >
+                {profile.phone}
+              </a>
+            </div>
             <div className="mt-6 flex flex-wrap gap-3">
               {links.map((l) => (
                 <a

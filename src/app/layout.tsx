@@ -10,7 +10,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Avishek Chakraborty | CSE Graduate · Data, Databases & Applied AI",
   description:
-    "Portfolio of Avishek Chakraborty: CSE graduate ranked 3rd of 128 at AUST, adjunct lecturer and computer vision research assistant working with SQL, Python and AI.",
+    "Portfolio of Avishek Chakraborty: CSE graduate (CGPA 3.859, Dean's List of Honor), adjunct lecturer and computer vision research assistant working with SQL, Python and AI.",
   openGraph: {
     title: "Avishek Chakraborty",
     description: "CSE Graduate · Data, Databases & Applied AI",

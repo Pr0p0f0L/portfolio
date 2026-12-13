@@ -7,6 +7,7 @@ export const profile = {
   roleLine: "Research Assistant at IUB · Adjunct Lecturer at Southeast University",
   location: "Dhaka, Bangladesh",
   email: "avishekc1240@gmail.com",
+  phone: "+8801601718465",
   linkedin: "https://www.linkedin.com/in/avic1240",
   // Add your GitHub profile link here when you have public repos, e.g. "https://github.com/your-username"
   github: "",
@@ -15,7 +16,7 @@ export const profile = {
 };
 
 export const summary =
-  "CSE graduate ranked 3rd of 128 at AUST (CGPA 3.859, Dean's List) with strong foundations in SQL, relational databases, Python and data structures. I have taught DBMS, Data Analytics and Data Mining at university level and conduct applied computer vision research with YOLO. I'm eager to apply data, database and AI skills to real business operations, and I'm quick to pick up new tools and workflows.";
+  "CSE graduate (CGPA 3.859, Dean's List of Honor) with strong foundations in SQL, relational databases, Python and data structures. I have taught DBMS, Data Analytics and Data Mining at university level and conduct applied computer vision research with YOLO. I'm eager to apply data, database and AI skills to real business operations, and I'm quick to pick up new tools and workflows.";
 
 export const highlights = [
   { value: "Dean's List", label: "of Honor, AUST" },
