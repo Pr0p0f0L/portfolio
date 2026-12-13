@@ -11,7 +11,7 @@ export const profile = {
   // Add your GitHub profile link here when you have public repos, e.g. "https://github.com/your-username"
   github: "",
   // Set to "/Avishek_Chakraborty_CV.pdf" after putting your CV PDF in the public/ folder
-  cvFile: "",
+  cvFile: "/Avishek_Chakraborty_CV.pdf",
 };
 
 export const summary =
